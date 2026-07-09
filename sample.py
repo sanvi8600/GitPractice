@@ -1,7 +1,3 @@
-a=int(input("Enter the First Number="))
-b=int(input("Enter the second Number="))
-
-if (a>b and b>a):
-    print("First Number is Largest")
-else:
-    print("Second Number is Largest")
+print("Sanika")
+print("Sanika Bhagat")
+print("i am from sangli")
